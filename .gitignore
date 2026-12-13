@@ -1,0 +1,8 @@
+.vagrant/
+*.log
+.DS_Store
+Vagrantfile.backup
+.vscode/
+*.pem
+*.key
+.env
